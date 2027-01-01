@@ -1,0 +1,7 @@
+# Private: your login, key, chats and answers
+cookies*.txt
+account.txt
+api_key.txt
+chats.*
+outputs*.jsonl
+__pycache__/
